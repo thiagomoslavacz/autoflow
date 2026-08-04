@@ -5,7 +5,7 @@ export default function Home() {
       <p className="text-lg text-gray-500">
         Control customers, vehicles and work orders in one place.
       </p>
-      <button className="bg-blue-500 text-white p-2 rounded-md hover:bg-blue-600 mt-5">
+      <button className="bg-primary text-white p-2 rounded-md hover:scale-105 transition-all duration-300 mt-5 cursor-pointer">
         Get Started
       </button>
     </div>
